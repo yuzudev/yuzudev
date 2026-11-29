@@ -1,1 +1,1 @@
-new username: @yuzucchii
+new username: [@yuzucchii](https://github.com/yuzudev/yuzudev/commits?author=yuzucchii)
